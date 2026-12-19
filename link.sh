@@ -20,3 +20,14 @@ ln -s ~/dotfiles/Rprofile ~/.Rprofile
 echo 'source ${HOME}/dotfiles/mybashrc' >> ~/.bashrc
 
 ln -s ~/dotfiles/xmodmap ~/.xmodmap
+
+
+# AGENTS.md
+mkdir -p ~/.config/agents
+ln -s ~/dotfiles/AGENTS.md ~/.config/agents/AGENTS.md
+
+mkdir -p ~/.config/codex
+ln -s ~/dotfiles/AGENTS.md ~/.config/codex/AGENTS.md
+
+###
+
